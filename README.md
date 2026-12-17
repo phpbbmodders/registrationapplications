@@ -30,7 +30,7 @@ More, with captions: [all screenshots](docs/images/screenshots/README.md).
 Authorized staff see **Applications (count)** in the navigation bar. Register a
 test account with your questions filled in, then review it from that page.
 
-See [the administration guide](docs/administration.md) for privacy, denial,
+See [the administration guide](contrib/administration.md) for privacy, denial,
 COPPA, account lifecycle, and upgrade behavior.
 
 ## Development
